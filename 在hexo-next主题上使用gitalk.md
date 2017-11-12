@@ -1,0 +1,1 @@
+根据这个[pull request](https://github.com/iissnan/hexo-theme-next/pull/1814/files)进行改动
