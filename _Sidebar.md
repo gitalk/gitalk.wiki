@@ -1,0 +1,1 @@
+[gitalk mechanism 原理](https://carl-zk.github.io/blog/2020/03/03/gitalk-%E8%BF%90%E4%BD%9C%E5%8E%9F%E7%90%86/)
